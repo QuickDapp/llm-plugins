@@ -1,0 +1,27 @@
+{
+  "name": "quickdapp-plugins",
+  "packageManager": "bun@1.1.42",
+  "version": "1.0.0",
+  "description": "Claude Code plugins for QuickDapp development",
+  "author": "QuickDapp team",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/QuickDapp/llm-plugin"
+  },
+  "homepage": "https://quickdapp.xyz",
+  "keywords": [
+    "claude-code",
+    "plugin",
+    "marketplace",
+    "quickdapp"
+  ],
+  "scripts": {
+    "prepare": "husky"
+  },
+  "devDependencies": {
+    "@commitlint/cli": "^19.6.1",
+    "@commitlint/config-conventional": "^19.6.0",
+    "husky": "^9.1.7"
+  }
+}

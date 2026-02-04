@@ -1,0 +1,22 @@
+{
+  "name": "quickdapp-plugins",
+  "owner": {
+    "name": "QuickDapp team",
+    "email": "support@quickdapp.xyz"
+  },
+  "metadata": {
+    "description": "Claude Code plugins for QuickDapp development",
+    "repository": "https://github.com/QuickDapp/llm-plugin"
+  },
+  "plugins": [
+    {
+      "name": "quickdapp",
+      "source": "./plugins/quickdapp",
+      "description": "A plugin for scaffolding and developing QuickDapp projects with convention-adherent code",
+      "version": "1.0.0",
+      "keywords": ["quickdapp", "scaffold", "web3", "dapp", "boilerplate"],
+      "license": "MIT",
+      "repository": "https://github.com/QuickDapp/llm-plugin"
+    }
+  ]
+}
