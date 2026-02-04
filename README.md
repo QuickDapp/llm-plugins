@@ -7,7 +7,7 @@ Claude Code plugins for scaffolding and developing [QuickDapp](https://quickdapp
 Add this marketplace to Claude Code:
 
 ```
-/plugin marketplace add QuickDapp/llm-plugin
+/plugin marketplace add QuickDapp/llm-plugins
 ```
 
 Install the plugin:
@@ -18,12 +18,12 @@ Install the plugin:
 
 ## Available Commands
 
-### create-quickdapp-project
+### create-project
 
 Scaffold a new QuickDapp project interactively.
 
 ```
-/quickdapp:create-quickdapp-project
+/quickdapp:create-project
 ```
 
 Prompts for folder name, variant (base or web3), and package runner (bunx or npx), then runs the CLI and displays next steps.

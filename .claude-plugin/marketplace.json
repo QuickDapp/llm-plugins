@@ -6,7 +6,7 @@
   },
   "metadata": {
     "description": "Claude Code plugins for QuickDapp development",
-    "repository": "https://github.com/QuickDapp/llm-plugin"
+    "repository": "https://github.com/QuickDapp/llm-plugins"
   },
   "plugins": [
     {
@@ -16,7 +16,7 @@
       "version": "1.0.0",
       "keywords": ["quickdapp", "scaffold", "web3", "dapp", "boilerplate"],
       "license": "MIT",
-      "repository": "https://github.com/QuickDapp/llm-plugin"
+      "repository": "https://github.com/QuickDapp/llm-plugins"
     }
   ]
 }

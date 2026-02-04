@@ -7,7 +7,7 @@
     "url": "https://quickdapp.xyz"
   },
   "homepage": "https://quickdapp.xyz",
-  "repository": "https://github.com/QuickDapp/llm-plugin",
+  "repository": "https://github.com/QuickDapp/llm-plugins",
   "license": "MIT",
   "keywords": ["quickdapp", "scaffold", "web3", "dapp", "boilerplate"]
 }

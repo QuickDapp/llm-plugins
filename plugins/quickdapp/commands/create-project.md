@@ -1,5 +1,5 @@
 ---
-description: Scaffold a new QuickDapp project using the create-quickdapp CLI.
+description: Scaffold a new QuickDapp project using the QuickDapp CLI.
 ---
 
 # Create QuickDapp Project
