@@ -12,8 +12,8 @@ When writing or modifying code in a QuickDapp project, follow these steps:
 
 ## 2. Fetch version-specific documentation
 
-- Attempt to fetch documentation from `https://quickdapp.xyz/docs-versions/{version}/llms.txt`, where `{version}` is the QuickDapp version from `package.json`.
-- If the version-specific URL fails (404 or other error), fall back to `https://quickdapp.xyz/llms.txt`.
+- Attempt to fetch documentation from `https://quickdapp.hiddentao.com/docs-versions/{version}/llms.txt`, where `{version}` is the QuickDapp version from `package.json`.
+- If the version-specific URL fails (404 or other error), fall back to `https://quickdapp.hiddentao.com/llms.txt`.
 - Use the fetched documentation as additional context for conventions and API usage.
 
 ## 3. Detect variant

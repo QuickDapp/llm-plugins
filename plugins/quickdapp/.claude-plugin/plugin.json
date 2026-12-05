@@ -1,12 +1,12 @@
 {
   "name": "quickdapp",
   "description": "A plugin for scaffolding and developing QuickDapp projects with convention-adherent code",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": {
     "name": "QuickDapp team",
-    "url": "https://quickdapp.xyz"
+    "url": "https://quickdapp.hiddentao.com"
   },
-  "homepage": "https://quickdapp.xyz",
+  "homepage": "https://quickdapp.hiddentao.com",
   "repository": "https://github.com/QuickDapp/llm-plugins",
   "license": "MIT",
   "keywords": ["quickdapp", "scaffold", "web3", "dapp", "boilerplate"]

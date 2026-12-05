@@ -1,6 +1,6 @@
 # QuickDapp Claude Code Plugins
 
-Claude Code plugins for scaffolding and developing [QuickDapp](https://quickdapp.xyz) projects.
+Claude Code plugins for scaffolding and developing [QuickDapp](https://quickdapp.hiddentao.com) projects.
 
 ## Installation
 
@@ -35,7 +35,7 @@ Prompts for folder name, variant (base or web3), and package runner (bunx or npx
 Automatically activated when writing code in a QuickDapp project. Ensures adherence to project conventions by:
 
 - Reading project `CLAUDE.md` for conventions
-- Fetching version-specific documentation from quickdapp.xyz
+- Fetching version-specific documentation from quickdapp.hiddentao.com
 - Enforcing TypeScript, DrizzleORM, GraphQL schema-first, React named exports, and other conventions
 - Detecting Web3 variant and applying additional conventions
 - Flagging convention violations before proceeding
